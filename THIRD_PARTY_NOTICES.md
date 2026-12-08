@@ -36,3 +36,7 @@ SOFTWARE.
 The data come from the Kraken API of Octopus Energy Germany
 (https://developer.oeg-kraken.energy), read with the customer's own account.
 This integration is not affiliated with Octopus Energy.
+
+## Trademarks
+
+Octopus Energy and its logo are trademarks of Octopus Energy Germany GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy Germany GmbH.

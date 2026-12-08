@@ -19,6 +19,8 @@ real Octopus Germany account yet.
 
 Documentation: [English](docs/en.md) · [Français](docs/fr.md).
 
+Octopus Energy and its logo are trademarks of Octopus Energy Germany GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy Germany GmbH.
+
 ## Development
 
 ```bash

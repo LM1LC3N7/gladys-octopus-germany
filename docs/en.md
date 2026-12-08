@@ -23,6 +23,8 @@ no boost, no meter reading sent).
 > it was written from the published API schema and from the queries of
 > octopus_germany (Home Assistant, MIT). Please report what you see.
 
+Octopus Energy and its logo are trademarks of Octopus Energy Germany GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy Germany GmbH.
+
 ## Setup
 
 1. **Recommended: an API key** of your Octopus account (`sk_live_…`). It is

@@ -24,6 +24,8 @@ appareils (ni recharge pilotée, ni boost, ni relevé envoyé).
 > requêtes d'octopus_germany (Home Assistant, MIT). Dites-nous ce que vous
 > voyez.
 
+Octopus Energy et son logo sont des marques d'Octopus Energy Germany GmbH. Cette intégration est non officielle, sans lien avec Octopus Energy Germany GmbH ni approuvée par Octopus Energy Germany GmbH.
+
 ## Mise en route
 
 1. **Recommandé : une clé d'API** de votre compte Octopus (`sk_live_…`).

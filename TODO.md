@@ -40,6 +40,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (Constantine the Octopus logomark) from the inline SVG in the header of https://octopusenergy.de/; Octopus Energy Germany GmbH read in the footer of https://octopusenergy.de/ (no brand rule found).
+
 - **Version 0.1.0** set by hand (package, lock, manifest, image tag) when
   leaving the template; the Release workflow owns it from now on.
 - **`gladys_version: ">=5.3.0"`**: the catalog `countries` arrived in Gladys
